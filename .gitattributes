@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.ogg binary
+*.ttf binary
+*.png binary
+*.jpg binary
+*.mid binary

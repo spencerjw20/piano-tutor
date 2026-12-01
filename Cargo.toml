@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["crates/piano-core", "crates/piano-app", "tools/fetch-samples", "tools/pitch-bench"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT"
+rust-version = "1.90"
+
+[workspace.dependencies]
+piano-core = { path = "crates/piano-core" }
+realfft = "3.5"
+midly = "0.5"
+hound = "3.5"
+lewton = "0.10"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+anyhow = "1"
+rand = "0.8"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 4

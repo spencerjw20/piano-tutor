@@ -1,0 +1,604 @@
+name = "Concert Grand"
+description = "Yamaha C5 grand piano (Salamander Grand Piano V3)"
+license = "Salamander Grand Piano V3 by Alexander Holm, CC-BY 3.0"
+gain_db = -1.5
+
+[[sample]]
+file = "102_v12.ogg"
+midi = 102
+level = 0.73
+
+[[sample]]
+file = "102_v16.ogg"
+midi = 102
+level = 1.00
+
+[[sample]]
+file = "102_v4.ogg"
+midi = 102
+level = 0.20
+
+[[sample]]
+file = "102_v8.ogg"
+midi = 102
+level = 0.47
+
+[[sample]]
+file = "105_v12.ogg"
+midi = 105
+level = 0.73
+
+[[sample]]
+file = "105_v16.ogg"
+midi = 105
+level = 1.00
+
+[[sample]]
+file = "105_v4.ogg"
+midi = 105
+level = 0.20
+
+[[sample]]
+file = "105_v8.ogg"
+midi = 105
+level = 0.47
+
+[[sample]]
+file = "108_v12.ogg"
+midi = 108
+level = 0.73
+
+[[sample]]
+file = "108_v16.ogg"
+midi = 108
+level = 1.00
+
+[[sample]]
+file = "108_v4.ogg"
+midi = 108
+level = 0.20
+
+[[sample]]
+file = "108_v8.ogg"
+midi = 108
+level = 0.47
+
+[[sample]]
+file = "21_v12.ogg"
+midi = 21
+level = 0.73
+
+[[sample]]
+file = "21_v16.ogg"
+midi = 21
+level = 1.00
+
+[[sample]]
+file = "21_v4.ogg"
+midi = 21
+level = 0.20
+
+[[sample]]
+file = "21_v8.ogg"
+midi = 21
+level = 0.47
+
+[[sample]]
+file = "24_v12.ogg"
+midi = 24
+level = 0.73
+
+[[sample]]
+file = "24_v16.ogg"
+midi = 24
+level = 1.00
+
+[[sample]]
+file = "24_v4.ogg"
+midi = 24
+level = 0.20
+
+[[sample]]
+file = "24_v8.ogg"
+midi = 24
+level = 0.47
+
+[[sample]]
+file = "27_v12.ogg"
+midi = 27
+level = 0.73
+
+[[sample]]
+file = "27_v16.ogg"
+midi = 27
+level = 1.00
+
+[[sample]]
+file = "27_v4.ogg"
+midi = 27
+level = 0.20
+
+[[sample]]
+file = "27_v8.ogg"
+midi = 27
+level = 0.47
+
+[[sample]]
+file = "30_v12.ogg"
+midi = 30
+level = 0.73
+
+[[sample]]
+file = "30_v16.ogg"
+midi = 30
+level = 1.00
+
+[[sample]]
+file = "30_v4.ogg"
+midi = 30
+level = 0.20
+
+[[sample]]
+file = "30_v8.ogg"
+midi = 30
+level = 0.47
+
+[[sample]]
+file = "33_v12.ogg"
+midi = 33
+level = 0.73
+
+[[sample]]
+file = "33_v16.ogg"
+midi = 33
+level = 1.00
+
+[[sample]]
+file = "33_v4.ogg"
+midi = 33
+level = 0.20
+
+[[sample]]
+file = "33_v8.ogg"
+midi = 33
+level = 0.47
+
+[[sample]]
+file = "36_v12.ogg"
+midi = 36
+level = 0.73
+
+[[sample]]
+file = "36_v16.ogg"
+midi = 36
+level = 1.00
+
+[[sample]]
+file = "36_v4.ogg"
+midi = 36
+level = 0.20
+
+[[sample]]
+file = "36_v8.ogg"
+midi = 36
+level = 0.47
+
+[[sample]]
+file = "39_v12.ogg"
+midi = 39
+level = 0.73
+
+[[sample]]
+file = "39_v16.ogg"
+midi = 39
+level = 1.00
+
+[[sample]]
+file = "39_v4.ogg"
+midi = 39
+level = 0.20
+
+[[sample]]
+file = "39_v8.ogg"
+midi = 39
+level = 0.47
+
+[[sample]]
+file = "42_v12.ogg"
+midi = 42
+level = 0.73
+
+[[sample]]
+file = "42_v16.ogg"
+midi = 42
+level = 1.00
+
+[[sample]]
+file = "42_v4.ogg"
+midi = 42
+level = 0.20
+
+[[sample]]
+file = "42_v8.ogg"
+midi = 42
+level = 0.47
+
+[[sample]]
+file = "45_v12.ogg"
+midi = 45
+level = 0.73
+
+[[sample]]
+file = "45_v16.ogg"
+midi = 45
+level = 1.00
+
+[[sample]]
+file = "45_v4.ogg"
+midi = 45
+level = 0.20
+
+[[sample]]
+file = "45_v8.ogg"
+midi = 45
+level = 0.47
+
+[[sample]]
+file = "48_v12.ogg"
+midi = 48
+level = 0.73
+
+[[sample]]
+file = "48_v16.ogg"
+midi = 48
+level = 1.00
+
+[[sample]]
+file = "48_v4.ogg"
+midi = 48
+level = 0.20
+
+[[sample]]
+file = "48_v8.ogg"
+midi = 48
+level = 0.47
+
+[[sample]]
+file = "51_v12.ogg"
+midi = 51
+level = 0.73
+
+[[sample]]
+file = "51_v16.ogg"
+midi = 51
+level = 1.00
+
+[[sample]]
+file = "51_v4.ogg"
+midi = 51
+level = 0.20
+
+[[sample]]
+file = "51_v8.ogg"
+midi = 51
+level = 0.47
+
+[[sample]]
+file = "54_v12.ogg"
+midi = 54
+level = 0.73
+
+[[sample]]
+file = "54_v16.ogg"
+midi = 54
+level = 1.00
+
+[[sample]]
+file = "54_v4.ogg"
+midi = 54
+level = 0.20
+
+[[sample]]
+file = "54_v8.ogg"
+midi = 54
+level = 0.47
+
+[[sample]]
+file = "57_v12.ogg"
+midi = 57
+level = 0.73
+
+[[sample]]
+file = "57_v16.ogg"
+midi = 57
+level = 1.00
+
+[[sample]]
+file = "57_v4.ogg"
+midi = 57
+level = 0.20
+
+[[sample]]
+file = "57_v8.ogg"
+midi = 57
+level = 0.47
+
+[[sample]]
+file = "60_v12.ogg"
+midi = 60
+level = 0.73
+
+[[sample]]
+file = "60_v16.ogg"
+midi = 60
+level = 1.00
+
+[[sample]]
+file = "60_v4.ogg"
+midi = 60
+level = 0.20
+
+[[sample]]
+file = "60_v8.ogg"
+midi = 60
+level = 0.47
+
+[[sample]]
+file = "63_v12.ogg"
+midi = 63
+level = 0.73
+
+[[sample]]
+file = "63_v16.ogg"
+midi = 63
+level = 1.00
+
+[[sample]]
+file = "63_v4.ogg"
+midi = 63
+level = 0.20
+
+[[sample]]
+file = "63_v8.ogg"
+midi = 63
+level = 0.47
+
+[[sample]]
+file = "66_v12.ogg"
+midi = 66
+level = 0.73
+
+[[sample]]
+file = "66_v16.ogg"
+midi = 66
+level = 1.00
+
+[[sample]]
+file = "66_v4.ogg"
+midi = 66
+level = 0.20
+
+[[sample]]
+file = "66_v8.ogg"
+midi = 66
+level = 0.47
+
+[[sample]]
+file = "69_v12.ogg"
+midi = 69
+level = 0.73
+
+[[sample]]
+file = "69_v16.ogg"
+midi = 69
+level = 1.00
+
+[[sample]]
+file = "69_v4.ogg"
+midi = 69
+level = 0.20
+
+[[sample]]
+file = "69_v8.ogg"
+midi = 69
+level = 0.47
+
+[[sample]]
+file = "72_v12.ogg"
+midi = 72
+level = 0.73
+
+[[sample]]
+file = "72_v16.ogg"
+midi = 72
+level = 1.00
+
+[[sample]]
+file = "72_v4.ogg"
+midi = 72
+level = 0.20
+
+[[sample]]
+file = "72_v8.ogg"
+midi = 72
+level = 0.47
+
+[[sample]]
+file = "75_v12.ogg"
+midi = 75
+level = 0.73
+
+[[sample]]
+file = "75_v16.ogg"
+midi = 75
+level = 1.00
+
+[[sample]]
+file = "75_v4.ogg"
+midi = 75
+level = 0.20
+
+[[sample]]
+file = "75_v8.ogg"
+midi = 75
+level = 0.47
+
+[[sample]]
+file = "78_v12.ogg"
+midi = 78
+level = 0.73
+
+[[sample]]
+file = "78_v16.ogg"
+midi = 78
+level = 1.00
+
+[[sample]]
+file = "78_v4.ogg"
+midi = 78
+level = 0.20
+
+[[sample]]
+file = "78_v8.ogg"
+midi = 78
+level = 0.47
+
+[[sample]]
+file = "81_v12.ogg"
+midi = 81
+level = 0.73
+
+[[sample]]
+file = "81_v16.ogg"
+midi = 81
+level = 1.00
+
+[[sample]]
+file = "81_v4.ogg"
+midi = 81
+level = 0.20
+
+[[sample]]
+file = "81_v8.ogg"
+midi = 81
+level = 0.47
+
+[[sample]]
+file = "84_v12.ogg"
+midi = 84
+level = 0.73
+
+[[sample]]
+file = "84_v16.ogg"
+midi = 84
+level = 1.00
+
+[[sample]]
+file = "84_v4.ogg"
+midi = 84
+level = 0.20
+
+[[sample]]
+file = "84_v8.ogg"
+midi = 84
+level = 0.47
+
+[[sample]]
+file = "87_v12.ogg"
+midi = 87
+level = 0.73
+
+[[sample]]
+file = "87_v16.ogg"
+midi = 87
+level = 1.00
+
+[[sample]]
+file = "87_v4.ogg"
+midi = 87
+level = 0.20
+
+[[sample]]
+file = "87_v8.ogg"
+midi = 87
+level = 0.47
+
+[[sample]]
+file = "90_v12.ogg"
+midi = 90
+level = 0.73
+
+[[sample]]
+file = "90_v16.ogg"
+midi = 90
+level = 1.00
+
+[[sample]]
+file = "90_v4.ogg"
+midi = 90
+level = 0.20
+
+[[sample]]
+file = "90_v8.ogg"
+midi = 90
+level = 0.47
+
+[[sample]]
+file = "93_v12.ogg"
+midi = 93
+level = 0.73
+
+[[sample]]
+file = "93_v16.ogg"
+midi = 93
+level = 1.00
+
+[[sample]]
+file = "93_v4.ogg"
+midi = 93
+level = 0.20
+
+[[sample]]
+file = "93_v8.ogg"
+midi = 93
+level = 0.47
+
+[[sample]]
+file = "96_v12.ogg"
+midi = 96
+level = 0.73
+
+[[sample]]
+file = "96_v16.ogg"
+midi = 96
+level = 1.00
+
+[[sample]]
+file = "96_v4.ogg"
+midi = 96
+level = 0.20
+
+[[sample]]
+file = "96_v8.ogg"
+midi = 96
+level = 0.47
+
+[[sample]]
+file = "99_v12.ogg"
+midi = 99
+level = 0.73
+
+[[sample]]
+file = "99_v16.ogg"
+midi = 99
+level = 1.00
+
+[[sample]]
+file = "99_v4.ogg"
+midi = 99
+level = 0.20
+
+[[sample]]
+file = "99_v8.ogg"
+midi = 99
+level = 0.47

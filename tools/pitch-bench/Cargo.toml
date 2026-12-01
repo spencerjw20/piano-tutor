@@ -1,0 +1,12 @@
+[package]
+name = "pitch-bench"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+piano-core.workspace = true
+hound.workspace = true
+anyhow.workspace = true

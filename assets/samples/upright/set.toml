@@ -1,0 +1,334 @@
+name = "Living Room Upright"
+description = "Kawai upright piano recorded in a home (Upright Piano KW)"
+license = "Upright Piano KW by FreePats, CC0 1.0"
+gain_db = -3.0
+
+[[sample]]
+file = "102_vH.ogg"
+midi = 102
+level = 1.00
+
+[[sample]]
+file = "102_vL.ogg"
+midi = 102
+level = 0.35
+
+[[sample]]
+file = "105_vH.ogg"
+midi = 105
+level = 1.00
+
+[[sample]]
+file = "105_vL.ogg"
+midi = 105
+level = 0.35
+
+[[sample]]
+file = "107_vH.ogg"
+midi = 107
+level = 1.00
+
+[[sample]]
+file = "108_vH.ogg"
+midi = 108
+level = 1.00
+
+[[sample]]
+file = "108_vL.ogg"
+midi = 108
+level = 0.35
+
+[[sample]]
+file = "21_vH.ogg"
+midi = 21
+level = 1.00
+
+[[sample]]
+file = "21_vL.ogg"
+midi = 21
+level = 0.35
+
+[[sample]]
+file = "23_vH.ogg"
+midi = 23
+level = 1.00
+
+[[sample]]
+file = "24_vH.ogg"
+midi = 24
+level = 1.00
+
+[[sample]]
+file = "24_vL.ogg"
+midi = 24
+level = 0.35
+
+[[sample]]
+file = "27_vH.ogg"
+midi = 27
+level = 1.00
+
+[[sample]]
+file = "27_vL.ogg"
+midi = 27
+level = 0.35
+
+[[sample]]
+file = "30_vH.ogg"
+midi = 30
+level = 1.00
+
+[[sample]]
+file = "30_vL.ogg"
+midi = 30
+level = 0.35
+
+[[sample]]
+file = "33_vH.ogg"
+midi = 33
+level = 1.00
+
+[[sample]]
+file = "33_vL.ogg"
+midi = 33
+level = 0.35
+
+[[sample]]
+file = "35_vH.ogg"
+midi = 35
+level = 1.00
+
+[[sample]]
+file = "36_vH.ogg"
+midi = 36
+level = 1.00
+
+[[sample]]
+file = "36_vL.ogg"
+midi = 36
+level = 0.35
+
+[[sample]]
+file = "39_vH.ogg"
+midi = 39
+level = 1.00
+
+[[sample]]
+file = "39_vL.ogg"
+midi = 39
+level = 0.35
+
+[[sample]]
+file = "42_vH.ogg"
+midi = 42
+level = 1.00
+
+[[sample]]
+file = "42_vL.ogg"
+midi = 42
+level = 0.35
+
+[[sample]]
+file = "45_vL.ogg"
+midi = 45
+level = 0.35
+
+[[sample]]
+file = "47_vH.ogg"
+midi = 47
+level = 1.00
+
+[[sample]]
+file = "48_vH.ogg"
+midi = 48
+level = 1.00
+
+[[sample]]
+file = "48_vL.ogg"
+midi = 48
+level = 0.35
+
+[[sample]]
+file = "51_vH.ogg"
+midi = 51
+level = 1.00
+
+[[sample]]
+file = "51_vL.ogg"
+midi = 51
+level = 0.35
+
+[[sample]]
+file = "54_vH.ogg"
+midi = 54
+level = 1.00
+
+[[sample]]
+file = "54_vL.ogg"
+midi = 54
+level = 0.35
+
+[[sample]]
+file = "57_vH.ogg"
+midi = 57
+level = 1.00
+
+[[sample]]
+file = "57_vL.ogg"
+midi = 57
+level = 0.35
+
+[[sample]]
+file = "59_vH.ogg"
+midi = 59
+level = 1.00
+
+[[sample]]
+file = "60_vL.ogg"
+midi = 60
+level = 0.35
+
+[[sample]]
+file = "63_vH.ogg"
+midi = 63
+level = 1.00
+
+[[sample]]
+file = "63_vL.ogg"
+midi = 63
+level = 0.35
+
+[[sample]]
+file = "66_vH.ogg"
+midi = 66
+level = 1.00
+
+[[sample]]
+file = "66_vL.ogg"
+midi = 66
+level = 0.35
+
+[[sample]]
+file = "69_vH.ogg"
+midi = 69
+level = 1.00
+
+[[sample]]
+file = "69_vL.ogg"
+midi = 69
+level = 0.35
+
+[[sample]]
+file = "71_vH.ogg"
+midi = 71
+level = 1.00
+
+[[sample]]
+file = "72_vH.ogg"
+midi = 72
+level = 1.00
+
+[[sample]]
+file = "72_vL.ogg"
+midi = 72
+level = 0.35
+
+[[sample]]
+file = "75_vH.ogg"
+midi = 75
+level = 1.00
+
+[[sample]]
+file = "75_vL.ogg"
+midi = 75
+level = 0.35
+
+[[sample]]
+file = "78_vH.ogg"
+midi = 78
+level = 1.00
+
+[[sample]]
+file = "78_vL.ogg"
+midi = 78
+level = 0.35
+
+[[sample]]
+file = "81_vH.ogg"
+midi = 81
+level = 1.00
+
+[[sample]]
+file = "81_vL.ogg"
+midi = 81
+level = 0.35
+
+[[sample]]
+file = "83_vH.ogg"
+midi = 83
+level = 1.00
+
+[[sample]]
+file = "84_vH.ogg"
+midi = 84
+level = 1.00
+
+[[sample]]
+file = "84_vL.ogg"
+midi = 84
+level = 0.35
+
+[[sample]]
+file = "87_vH.ogg"
+midi = 87
+level = 1.00
+
+[[sample]]
+file = "87_vL.ogg"
+midi = 87
+level = 0.35
+
+[[sample]]
+file = "90_vH.ogg"
+midi = 90
+level = 1.00
+
+[[sample]]
+file = "90_vL.ogg"
+midi = 90
+level = 0.35
+
+[[sample]]
+file = "93_vH.ogg"
+midi = 93
+level = 1.00
+
+[[sample]]
+file = "93_vL.ogg"
+midi = 93
+level = 0.35
+
+[[sample]]
+file = "95_vH.ogg"
+midi = 95
+level = 1.00
+
+[[sample]]
+file = "96_vH.ogg"
+midi = 96
+level = 1.00
+
+[[sample]]
+file = "96_vL.ogg"
+midi = 96
+level = 0.35
+
+[[sample]]
+file = "99_vH.ogg"
+midi = 99
+level = 1.00
+
+[[sample]]
+file = "99_vL.ogg"
+midi = 99
+level = 0.35

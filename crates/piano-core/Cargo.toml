@@ -1,0 +1,15 @@
+[package]
+name = "piano-core"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+realfft.workspace = true
+midly.workspace = true
+serde.workspace = true
+anyhow.workspace = true
+
+[dev-dependencies]
+hound.workspace = true

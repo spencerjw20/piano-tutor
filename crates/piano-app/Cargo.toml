@@ -1,0 +1,30 @@
+[package]
+name = "piano-app"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Piano Tutor: learn piano with your microphone"
+default-run = "piano-tutor"
+
+[[bin]]
+name = "piano-tutor"
+path = "src/main.rs"
+
+[dependencies]
+piano-core.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+toml.workspace = true
+lewton.workspace = true
+wgpu = "30"
+winit = "0.30"
+cpal = "0.18"
+fontdue = "0.9"
+bytemuck = { version = "1", features = ["derive"] }
+pollster = "0.4"
+png = "0.18"
+directories = "6"
+ringbuf = "0.4"
+rfd = { version = "0.15", default-features = false, features = ["xdg-portal", "async-std"] }
+
